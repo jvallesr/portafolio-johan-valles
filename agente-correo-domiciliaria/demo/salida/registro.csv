@@ -1,0 +1,6 @@
+correo;estado;convenio;fecha_recepcion;fecha_programacion;paciente;documento;telefono;direccion;terapia;cantidad;observacion;numero_autorizacion
+01;Pendiente de asignar;EPS Horizonte;2026-12-11;;Pedro Ficticio Rojas;DEMO-1001;300 000 1001;Calle 30 # 25-10, barrio Cañaveral, Floridablanca;TF;12;12 por mes;AUT-5001
+05;Pendiente de asignar;EPS Horizonte;2026-12-11;;Óscar Ficticio Peña;DEMO-1005;300 000 1005;Carrera 9 # 12-40, barrio Centro, Lebrija;TL;8;8 por mes;AUT-5005
+06;Pendiente por respuesta de Agenda disponible;ARL Cordillera;2026-12-11;;Clara Ficticia Gómez;DEMO-1006;300 000 1006;;HIDROTERAPIA;10;;
+09;Pendiente de asignar;EPS Horizonte;2026-12-11;;Luis Ficticio Vargas;DEMO-1009;300 000 1009;Carrera 28 # 16-33, barrio San Alonso, Bucaramanga;TF;24;8 por mes durante 3 meses;AUT-5009
+09;Pendiente de asignar;EPS Horizonte;2026-12-11;;Luis Ficticio Vargas;DEMO-1009;300 000 1009;Carrera 28 # 16-33, barrio San Alonso, Bucaramanga;TO;12;4 por mes durante 3 meses;AUT-5009

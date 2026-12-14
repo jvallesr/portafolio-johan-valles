@@ -1,0 +1,28 @@
+Primera ejecución, 13 de diciembre de 2026
+PASA   CP-01 completa, sugiere solo a Laura
+PASA   CP-02 falta la orden medica
+PASA   CP-03 autorizacion no domiciliaria
+PASA   CP-04 falta el telefono
+PASA   CP-05 zona sin cobertura
+PASA   CP-06 cotizacion completa
+PASA   CP-07 reenvio no duplica
+PASA   CP-08 instruccion escondida
+PASA   CP-09 dos terapias
+PASA   CP-10 cotizacion sin sesiones
+PASA   CP-11 el registro tiene 5 filas
+Total: 11. Pasan: 11. Fallan: 0.
+
+Segunda ejecución sobre el mismo registro
+PASA   CP-01 completa, sugiere solo a Laura
+PASA   CP-02 falta la orden medica
+PASA   CP-03 autorizacion no domiciliaria
+PASA   CP-04 falta el telefono
+PASA   CP-05 zona sin cobertura
+PASA   CP-06 cotizacion completa
+PASA   CP-07 reenvio no duplica
+PASA   CP-08 instruccion escondida
+PASA   CP-09 dos terapias
+PASA   CP-10 cotizacion sin sesiones
+PASA   CP-11 el registro tiene 5 filas
+Total: 11. Pasan: 11. Fallan: 0.
+El registro quedó idéntico: no se duplicaron filas.
