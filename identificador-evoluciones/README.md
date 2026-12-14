@@ -1,20 +1,22 @@
 # Identificador de evoluciones repetidas
 
-Aplicación web en Google Apps Script que compara los textos de las evoluciones de terapia y muestra las que son iguales o casi iguales. La hice en octubre de 2026 para el área de atención domiciliaria de una IPS de Bucaramanga.
+Aplicación web en Google Apps Script que compara los textos de las evoluciones de terapia y muestra las que son iguales o casi iguales. La hice en octubre de 2026 por iniciativa propia, cuando coordinaba la atención domiciliaria de una IPS de Bucaramanga. No fue un encargo de la empresa.
 
 > Documentación elaborada el 13 de diciembre de 2026 a partir del código y de sus versiones guardadas. Los diagramas y las pruebas son de esa fecha. No incluye datos de pacientes ni de profesionales.
+>
+> **[Abrir la demostración](https://script.google.com/macros/s/AKfycbz7aJVd8SmmschhOgjp4ZnjWP9gYEzur7P6l5abJazXolHphWaIc0MTV0L6nKgO4ioyFw/exec)**. Pulsa "Analizar evoluciones". Los pacientes, los profesionales y los textos son inventados.
 
 ## Ficha
 
 | | |
 |---|---|
-| **Mi rol** | Líder de Asignación Domiciliaria. Hice la herramienta y solo la usaba yo |
+| **Mi rol** | Proyecto personal. Yo era Líder de Asignación Domiciliaria; hice la herramienta y solo la usaba yo |
 | **Cómo la construí** | Con ayuda de ChatGPT para escribir el código |
 | **Estado** | Quedó en desarrollo. Alcancé a hablar con dos profesionales para confirmar que podían hacer las correcciones en el sistema |
 | **Desarrollo** | 25 y 26 de octubre de 2026, 7 versiones guardadas |
 | **Tecnología** | Google Apps Script (JavaScript, motor V8), HTML, CSS y Google Sheets |
 | **Tamaño** | 243 líneas de servidor y 443 de interfaz |
-| **Datos** | 1.105 evoluciones, del 1 al 25 de octubre de 2026 |
+| **Datos analizados** | 1.105 evoluciones, del 1 al 25 de octubre de 2026 |
 
 ## El problema
 
@@ -123,4 +125,4 @@ El 13 de diciembre de 2026 ejecuté 15 casos contra el código del servidor, en 
 
 ## Código y datos
 
-Hice la herramienta mientras trabajaba en la empresa y usa datos de salud, así que aquí no están el código, la hoja ni capturas con registros reales.
+La herramienta trabajaba con datos de salud, así que aquí no están la hoja ni capturas con registros reales. La [demostración](https://script.google.com/macros/s/AKfycbz7aJVd8SmmschhOgjp4ZnjWP9gYEzur7P6l5abJazXolHphWaIc0MTV0L6nKgO4ioyFw/exec) es una copia de la aplicación con 1.105 evoluciones de 180 pacientes inventados, donde el código encuentra 64 parejas: 51 idénticas y 13 similares.
